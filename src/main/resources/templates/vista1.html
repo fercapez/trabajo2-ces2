@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>lista de animes</title>
+</head>
+
+<body>
+
+<h1>lista de animes</h1>
+
+<ul>
+    <li th:each="anime : ${nombres}" th:text="${anime}"></li>
+</ul>
+
+</body>
+</html>

@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+
+<h2>estadisticas</h2>
+
+<p th:text="'Hay animes sin personajes? ' + ${sinPersonajes}"></p>
+<p th:text="'Hay animes con más de un personaje? ' + ${masDeUno}"></p>
+<p th:text="'Ningún anime tiene más de 3 personajes? ' + ${masDeTres}"></p>
+
+</body>
+</html>
